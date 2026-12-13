@@ -9,7 +9,6 @@ for(j=0;j<3;j++)
 {
 printf("Enter value for abc[%d][%d]:", i, j);
 scanf("%d", &abc[i][j]);
-
 }
 
 printf("Elements Entered:\n");
