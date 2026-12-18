@@ -1,7 +1,8 @@
 #include<stdio.h>
 int main()
 {
-int abc[3][3]; 
+
+  int abc[3][3]; 
 int i, j; 
 for(i=0; i<3; i++) 
 {
