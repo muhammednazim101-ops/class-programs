@@ -2,7 +2,7 @@
 int main(void)
 {
    
-    int a[20][20], b[20][20], c[20][20];
+   int a[20][20], b[20][20], c[20][20];
     int m, n, i, j;
 
     printf("Enter the rows and columns of the matrices:\n");
